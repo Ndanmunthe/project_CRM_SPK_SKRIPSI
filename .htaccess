@@ -1,0 +1,4 @@
+# Izinkan akses ke folder project_server
+Order Allow,Deny
+Allow from all
+Options -Indexes
